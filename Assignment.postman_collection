@@ -1,0 +1,128 @@
+{
+  "info": {
+    "_postman_id": "2c4b69f7-bced-4831-afe7-56d0b38481ac",
+    "name": "Grid07 Assignment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53685627"
+  },
+  "item": [
+    {
+      "name": "Create Post",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"authorId\": \"replace-with-user-uuid\",\n  \"authorType\": \"USER\",\n  \"content\": \"Hello this is my first post!\"\n}"
+        },
+        "url": {
+          "raw": "localhost:8080/api/posts",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "posts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Comment (Bot)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"authorId\": \"replace-with-bot-uuid\",\n  \"authorType\": \"BOT\",\n  \"botId\": \"replace-with-bot-uuid\",\n  \"humanId\": \"replace-with-user-uuid\",\n  \"content\": \"Great post!\",\n  \"depthLevel\": 1\n}"
+        },
+        "url": {
+          "raw": "localhost:8080/api/posts/1/comments",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "posts",
+            "1",
+            "comments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Comment (Human)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"authorId\": \"replace-with-user-uuid\",\n  \"authorType\": \"USER\",\n  \"content\": \"Nice post!\",\n  \"depthLevel\": 1\n}"
+        },
+        "url": {
+          "raw": "localhost:8080/api/posts/1/comments",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "posts",
+            "1",
+            "comments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Like Post",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": \"replace-with-user-uuid\"\n}"
+        },
+        "url": {
+          "raw": "localhost:8080/api/posts/1/like",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "posts",
+            "1",
+            "like"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
