@@ -1,4 +1,4 @@
-# Grid07 Backend Engineering Assignment
+# Instagram Post,Like,Comment Simulator with Redis and docker(Multithreaded)
 
 ## Tech Stack
 - Java 17
